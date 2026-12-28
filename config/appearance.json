@@ -1,0 +1,19 @@
+{
+  "appearance": "dark",
+  "iconSize": 38,
+  "magnification": true,
+  "magnifiedSize": 57,
+  "autoHide": false,
+  "smartHide": false,
+  "dockPosition": "bottom",
+  "dockAllDisplays": false,
+  "menuBar": true,
+  "menuBarAutoHide": false,
+  "menuBarSmartHide": false,
+  "menuBarAllDisplays": false,
+  "showIndicators": true,
+  "bounceOnOpen": true,
+  "showStart": true,
+  "showTrash": true,
+  "showDownloads": true
+}

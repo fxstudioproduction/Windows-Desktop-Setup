@@ -1,0 +1,36 @@
+{
+  "winget": [
+    { "name": "Brave", "id": "Brave.Brave" },
+    { "name": "Everything", "id": "voidtools.Everything" },
+    { "name": "AutoHotkey", "id": "AutoHotkey.AutoHotkey" },
+    { "name": "Bitwarden", "id": "Bitwarden.Bitwarden" },
+    { "name": "Open Video Downloader", "id": "jely2002.youtube-dl-gui" },
+    { "name": "ArtCraft Launcher", "id": "ArtCraft.CraftLauncher" },
+    { "name": "7-Zip", "id": "7zip.7zip" },
+    { "name": "Kudu", "id": "AdventDevelopmentInc.Kudu" },
+    { "name": "LocalSend", "id": "LocalSend.LocalSend" }
+  ],
+  "downloads": [
+    {
+      "name": "RustyFiles",
+      "version": "1.3.4",
+      "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v1.3.4/rustyfiles-win-Portable.zip",
+      "sha256": "df9e23ec6139bce9f3d00a5c3ec3bb52beb0b404459f56f264f1d1ea6ea5076e",
+      "file": "rustyfiles.zip"
+    },
+    {
+      "name": "Muelle",
+      "version": "0.1.55",
+      "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.55/Muelle-Setup.exe",
+      "sha256": "6cb884f48d1fcb1244347e914e95bc494852dd04748055678b36d617ca1dbb4d",
+      "file": "muelle-setup.exe"
+    },
+    {
+      "name": "NekoDrop",
+      "version": "3.7.4",
+      "url": "https://github.com/zheznanohana/nekodrop/releases/download/v3.7.4/nekodrop-3.7.4-setup.exe",
+      "sha256": "99b15668db1e8c1e053a3535b5aa1220339a360a198637bcbd29639019e5ac9a",
+      "file": "nekodrop-setup.exe"
+    }
+  ]
+}
