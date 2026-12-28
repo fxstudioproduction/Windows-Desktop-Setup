@@ -25,6 +25,12 @@ Gli installer GitHub di RustyFiles, Muelle e NekoDrop hanno versione e SHA256 fi
 
 Per ripristinare il gestore di cartelle precedente, passa a `Restore-FolderDefault.ps1 -Backup` il percorso del file `folder-commands.json` presente nella cartella di backup indicata al termine dell’installazione.
 
+## Strumenti Windows opzionali
+
+Al termine di `Install.cmd` puoi aprire `System-Tools.cmd`, anche separatamente. Il menu avvia [Win11Debloat](https://github.com/Raphire/Win11Debloat) oppure [WinUtil](https://github.com/ChrisTitusTech/winutil) con una richiesta amministratore.
+
+I comandi ufficiali usati sono `irm https://debloat.raphi.re | iex` e `irm https://christitus.com/win | iex`. Scaricano codice aggiornato dai rispettivi siti al momento dell’avvio. Controlla la fonte e le opzioni prima di applicare modifiche. Crea un punto di ripristino e conserva un backup dei dati. Lo script di installazione non applica automaticamente modifiche di debloat, aggiornamenti o impostazioni di sicurezza.
+
 ## Dati e sicurezza
 
 Nessun account viene creato o configurato. Le app mantengono le proprie condizioni, informative sulla privacy e licenze. Il progetto non distribuisce installer di terzi. I download provengono da winget o dalle release GitHub indicate. I backup locali di configurazione sono in `.state` e possono contenere dati personali del PC su cui esegui lo script. Non pubblicarli.
